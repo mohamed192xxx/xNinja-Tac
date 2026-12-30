@@ -2,4 +2,4 @@
 
 Release assets and auto-update.
 
-Latest release: v3.8.9 (custom 3.8.9.0, based on official 3.6.5).
+Latest release: v3.9.0 (custom 3.9.0.0, based on official 3.6.5).
